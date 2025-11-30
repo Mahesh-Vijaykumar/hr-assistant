@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+venu/
+
+# ChromaDB
+.chromadb/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase credentials (if sensitive)
+*.json
+!requirements.txt
+!firebase_config.py
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
